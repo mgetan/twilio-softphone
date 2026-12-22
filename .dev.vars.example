@@ -1,0 +1,9 @@
+# Required secrets prompted during 1-Click Deploy to Cloudflare and used in local `wrangler dev`
+APP_PASSCODE=
+TWILIO_ACCOUNT_SID=
+TWILIO_AUTH_TOKEN=
+
+# Optional overrides (can also be configured in Cloudflare Workers Settings -> Variables and Secrets)
+# SESSION_SECRET=
+# MISSED_CALL_SMS_BODY=
+# MISSED_CALL_VOICE_GREETING=

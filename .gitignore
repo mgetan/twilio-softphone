@@ -1,0 +1,38 @@
+# Environment variables & secrets (NEVER commit to git)
+.env
+.env.*
+!.env.example
+*.env
+.dev.vars
+!.dev.vars.example
+
+# Local notes / roadmap
+PENDING_WORK.md
+elephant-goldfish/
+screenshots/
+screenshot/
+YouTube-*.md
+
+# Dependencies
+node_modules/
+dist/
+build/
+.wrangler/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local TTS & Walkthrough Voice Cloning
+.venv-tts/
+walkthrough/
+
